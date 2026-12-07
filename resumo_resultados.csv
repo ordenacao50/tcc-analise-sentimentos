@@ -1,0 +1,15 @@
+,,acuracia,acuracia,precisao_macro,precisao_macro,revocacao_macro,revocacao_macro,f1_macro,f1_macro
+,,mean,std,mean,std,mean,std,mean,std
+treino,modelo,,,,,,,,
+real_1256,ComplementNB,0.892,0.0072,0.8693,0.0175,0.6814,0.0132,0.7048,0.0167
+real_1256,MLP,0.9136,0.0075,0.8449,0.0135,0.7777,0.0188,0.8023,0.0172
+real_1256,Maioria,0.517,0.0,0.1723,0.0,0.3333,0.0,0.2272,0.0
+real_1256,RegressaoLogistica,0.9071,0.0071,0.8252,0.0174,0.8141,0.0235,0.8177,0.0154
+real_completo,ComplementNB,0.9066,0.0045,0.8898,0.0089,0.7211,0.0099,0.7551,0.0121
+real_completo,MLP,0.932,0.0038,0.8629,0.0068,0.8379,0.0214,0.8485,0.0106
+real_completo,Maioria,0.517,0.0,0.1723,0.0,0.3333,0.0,0.2272,0.0
+real_completo,RegressaoLogistica,0.933,0.0068,0.8435,0.0152,0.8909,0.0218,0.8637,0.0175
+sintetico_1256,ComplementNB,0.6057,0.0073,0.5357,0.0073,0.5154,0.0202,0.4827,0.0093
+sintetico_1256,MLP,0.6798,0.0104,0.5434,0.0084,0.528,0.0133,0.5168,0.0103
+sintetico_1256,Maioria,0.517,0.0,0.1723,0.0,0.3333,0.0,0.2272,0.0
+sintetico_1256,RegressaoLogistica,0.7155,0.0051,0.563,0.0067,0.559,0.0105,0.5505,0.0087
